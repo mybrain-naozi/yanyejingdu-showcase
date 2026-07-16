@@ -1,0 +1,25 @@
+name: 功能建议
+description: 提交科研阅读工作流或产品体验建议
+title: "[建议] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 你在什么研究任务中遇到了问题？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+      description: 希望研页精读如何帮助你完成这个任务？
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: 预期价值
+      description: 这个改进能节省什么步骤，或提高哪项结果质量？
