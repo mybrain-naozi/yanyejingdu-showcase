@@ -98,6 +98,18 @@
   </tr>
 </table>
 
+### 当前免费体验额度
+
+<table>
+  <tr>
+    <td align="center"><strong>5 篇 / 天</strong><br><sub>PDF 全文精读</sub></td>
+    <td align="center"><strong>50 次 / 天</strong><br><sub>论文证据问答</sub></td>
+    <td align="center"><strong>10 次 / 天</strong><br><sub>原文页面与图表解读</sub></td>
+  </tr>
+</table>
+
+额度按服务端自然日重置，实际使用情况和剩余额度以小程序「我的」工作台显示为准。
+
 - 上传、完成与后台分析任务保持幂等，重复请求不会重复创建论文。
 - 分片传输避免一次把整份 PDF 放进手机或服务器内存。
 - 模型重排和多模态解析均有超时回退，不阻断基础文本阅读。
