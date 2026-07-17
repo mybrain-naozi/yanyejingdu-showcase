@@ -24,7 +24,7 @@ if ($login -ne $Owner) {
 
 $fullName = "$Owner/$Repository"
 $repoExists = $true
-gh repo view $fullName --json name | Out-Null
+$null = gh repo view $fullName --json name 2>$null
 if ($LASTEXITCODE -ne 0) {
     $repoExists = $false
 }
